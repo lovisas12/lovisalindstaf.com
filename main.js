@@ -1,20 +1,20 @@
 (() => {
   // Images carry the crop saved in the design: s = scale, x/y = offset in % of the frame.
   const PROJECTS = [
-    { id: 'ment', title: 'MENT', tagline: 'Founding a longevity brand for women.', context: 'Founder · Longevity startup', label: 'Brand. Product. Launch.',
+    { id: 'hermine', title: 'Hermine', tagline: 'Founding a longevity brand for women.', context: 'Founder · Longevity startup', label: 'Brand. Product. Launch.',
       caps: ['Brand', 'Product', 'UX/UI', 'Concept', 'Copy', 'Experience'],
       chain: ['Idea', 'Positioning', 'Brand', 'Product', 'UX/UI', 'Copy', 'Launch'],
       meta: [['Role', 'Founder. Built the company, brand and product from first idea to launch'], ['Disciplines', 'Brand · Product · UX/UI · Concept · Copy · Experience'], ['Context', 'My own longevity company for women'], ['Delivered', 'Positioning, identity, product concept, app UX/UI, launch communication']],
-      cover: { src: 'assets/ment-cover-crop.webp', alt: 'MENT, brand hero', s: 1, x: 0, y: 14.796 }, aspect: '5/4',
-      hero: { video: 'assets/ment-video.mp4' },
+      cover: { src: 'assets/hermine-cover-crop.webp', alt: 'Hermine, brand hero', s: 1, x: 0, y: 14.796 }, aspect: '5/4',
+      hero: { video: 'assets/hermine-video.mp4' },
       chapters: [
-        ['The idea', 'Longevity was being sold as biohacking for men. Women were an afterthought.', 'I started MENT with a question: what would a longevity brand look like if it were built around women’s bodies, lives and ambitions from day one? No product, no name, no visual language yet. Just a conviction that the category needed a different voice.'],
+        ['The idea', 'Longevity was being sold as biohacking for men. Women were an afterthought.', 'I started Hermine with a question: what would a longevity brand look like if it were built around women’s bodies, lives and ambitions from day one? No product, no name, no visual language yet. Just a conviction that the category needed a different voice.'],
         ['My role', 'I founded it. Before there was a company, there was the idea.', 'As founder I set the vision and positioning, built the brand from name to visual identity, defined the product concept, designed the UX/UI and wrote the voice that ties it all together. Holding every thread myself meant the idea never got diluted between handoffs.'],
         ['The thinking', 'Science people trust. A tone they actually want to hear.', 'Health brands tend to pick a lane: clinical and cold, or soft and vague. I looked for the space between: evidence-led but warm, precise but never patronising. Every decision, from typography to onboarding copy, was tested against one question: does this make her feel informed, or managed?'],
         ['The creative direction', 'Quietly luxurious. Clinically clear.', 'An editorial identity with restrained colour, generous space and type that sits closer to a fashion house than a pharmacy. Biomarkers became a visual system of their own, data rendered with the care of a beautiful object.'],
         ['The experience', 'A product that turns markers into meaning.', 'The app translates complex health data into clear, personal guidance. I designed the journey from first test to ongoing insight, built the UI system and wrote the in-product language, so the product speaks with the same voice as the brand.',
-          [{ alt: 'App screens, results & insights', aspect: '2798/1272', src: 'assets/ment-app-heart.jpg' }]],
-        ['The outcome', 'A brand, a product and a story, built as one thing.', 'MENT went to market with a coherent identity, a designed product and the communication to launch it. The lesson I keep: when strategy, brand and product are shaped together, you never have to glue them back together later.']
+          [{ alt: 'App screens, results & insights', aspect: '2798/1272', src: 'assets/hermine-app-heart.jpg' }]],
+        ['The outcome', 'A brand, a product and a story, built as one thing.', 'Hermine went to market with a coherent identity, a designed product and the communication to launch it. The lesson I keep: when strategy, brand and product are shaped together, you never have to glue them back together later.']
       ] },
     { id: 'keyboardkit', title: 'KeyboardKit', tagline: 'Turning a developer product into a clearer, more premium digital experience.', context: 'Developer product · Freelance', label: 'Structure. Interface. Words.',
       caps: ['UX', 'UI', 'Information Architecture', 'Copy', 'Conversion', 'Product'],
@@ -57,7 +57,7 @@
   const EXP = [
     ['Saab', 'UX Lead / UX Designer', 'Design leadership for internal products and stakeholder alignment'],
     ['Saab', 'IT Project Management', 'Leading IT initiatives from scope to delivery'],
-    ['MENT', 'Founder', 'Longevity brand for women, from concept to launch'],
+    ['Hermine', 'Founder', 'Longevity brand for women, from concept to launch'],
     ['Freelance', 'Designer, KeyboardKit', 'UX/UI, information architecture, copy and conversion'],
     ['Girls at Tech Nordics & tech events', 'Events & Community', 'Concepts, programming, communication and coordination']
   ];
@@ -292,7 +292,7 @@
   initFrames(document);
 
   // ---------- Deep links ----------
-  const hash = location.hash.slice(1);
+  const hash = location.hash.slice(1).replace(/^case-ment$/, 'case-hermine'); // MENT was renamed Hermine
   if (hash === 'about') setView('about');
   else {
     setView('home');

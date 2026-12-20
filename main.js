@@ -14,7 +14,7 @@
         ['The creative direction', 'Quietly luxurious. Clinically clear.', 'An editorial identity with restrained colour, generous space and type that sits closer to a fashion house than a pharmacy. Biomarkers became a visual system of their own, data rendered with the care of a beautiful object.'],
         ['The experience', 'A product that turns markers into meaning.', 'The app translates complex health data into clear, personal guidance. I designed the journey from first test to ongoing insight, built the UI system and wrote the in-product language, so the product speaks with the same voice as the brand.',
           [{ alt: 'App screens, results & insights', aspect: '2798/1272', src: 'assets/hermine-app-heart.jpg' }]],
-        ['The outcome', 'A brand, a product and a story, built as one thing.', 'Hermine went to market with a coherent identity, a designed product and the communication to launch it. The lesson I keep: when strategy, brand and product are shaped together, you never have to glue them back together later.']
+        ['The outcome', 'A brand, a product and a story, built as one thing.', 'Hermine now has a coherent identity, a designed product and the communication to launch it. The lesson I keep: when strategy, brand and product are shaped together, you never have to glue them back together later.']
       ] },
     { id: 'keyboardkit', title: 'KeyboardKit', tagline: 'Turning a developer product into a clearer, more premium digital experience.', context: 'Developer product · Freelance', label: 'Structure. Interface. Words.',
       caps: ['UX', 'UI', 'Information Architecture', 'Copy', 'Conversion', 'Product'],
